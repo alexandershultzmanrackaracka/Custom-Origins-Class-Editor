@@ -1,0 +1,7 @@
+PASS 37/37 exact executable signatures and PE build fingerprint
+PASS simulated gallery-first initialization: only legacy site 30 fails; all 35 retained signatures match
+PASS original vanilla jump target confirmed; no executable change required
+PASS: eight mode combinations; gallery 17/35, standalone legacy 19/37, Seamless 17/35; all required identity/equipment hooks retained
+PASS: exact legacy and altered native rows (base + both variants), all Cool Mage gear/spell/item fields, inventory plan, immutable source, invalid layout rejection
+PASS all 32 unique ID mappings and 96 parameter variants
+PASS registry and inventory plan: 3 active, 9 rows, all 10 quick slots preserved, memory allocation and full-list rejection
