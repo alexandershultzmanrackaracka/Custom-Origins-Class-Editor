@@ -1,7 +1,0 @@
-PASS: Windows x64 core cross-compile/link
-PASS: 8 compatibility mode combinations
-PASS: live row fixture tests
-PASS: 32 origin IDs and 96 parameter variants; registry and inventory plan
-PASS: gallery exact input SHA-256, four instruction ranges, disassembled branch destinations
-Gallery changed bytes: 140
-No in-game or frame timing tests.

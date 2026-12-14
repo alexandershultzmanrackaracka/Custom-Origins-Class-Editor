@@ -1,8 +1,7 @@
 CUSTOM ORIGINS — Drag-and-drop game data catalog builder v1.5.5
 
 QUICK START
-1. Extract this distribution. BuildClassEditor.exe is standalone and contains
-   the editor template; the source folder is optional.
+1. Extract this distribution. BuildClassEditor.exe, once compiled, contains the editor template.
 2. Create a ZIP of the game's effective regulation and matching game resources.
    Drop the ZIP onto BuildClassEditor.exe in Windows Explorer.
 3. Enter the path to your trusted Elden Ring Game folder when prompted. This
@@ -42,7 +41,7 @@ ZIPs containing only separately unpacked FMGs/DDS files, nested ZIP archives,
 RAR/7z, multiple alternate regulations, or mod-manager load-order recipes must
 first be prepared as a single effective game data set. The builder does not
 merge regulations. The HTML retains one blank initial origin, the existing
-32-class editor limit and the simplified clean INI format. The native scrolling gallery supports up to 32 origins. The matching DLLs are supplied in the release package. The finished HTML operates offline.
+32-class editor limit and the simplified clean INI format. The finished HTML operates offline. Actual in-game Origin support depends on the separately installed runtime.
 
 ADVANCED COMMAND LINE
 BuildClassEditor.exe -zip "C:\Mods\MyOverhaul.zip" -game "C:\Games\ELDEN RING\Game"
@@ -64,14 +63,14 @@ and complete real-world modded ZIP extraction remain untested here.
 
 BUILD SOURCE
 Go 1.23+. From source/editor/ (Windows):
-go build -trimpath -ldflags="-s -w" -o ../BuildClassEditor.exe catalog_builder.go zip_catalog.go core.go classification.go equipment.go weapons.go memory.go icons.go bc7.go archive.go archive_keys.go discovery.go ini.go editor_fields.go editor.go catalog_oodle_windows.go kraken_windows.go replace_windows.go
+go build -trimpath -ldflags="-s -w" -o ../../build/BuildClassEditor.exe catalog_builder.go zip_catalog.go core.go classification.go equipment.go weapons.go memory.go icons.go bc7.go archive.go archive_keys.go discovery.go ini.go editor_fields.go editor.go catalog_oodle_windows.go kraken_windows.go replace_windows.go
 The included editor template is embedded in the executable. Existing third-party
-Zstandard-derived source and license are retained under source/zstd/.
+Zstandard-derived source and license are retained under source/editor/zstd/.
 
 
 VERSION 1.5.5 — BASE RELEASE
 The sole public General setting is SeamlessCompatibility (0=auto, 1=force).
-Slot00 through Slot31 determine roster size. Legacy feature keys are ignored on import and removed on export. Install both bundled runtime DLLs.
+Slot00 through Slot31 determine roster size. Legacy feature keys are ignored on import and removed on export. This editor-only repository does not include runtime DLLs.
 
 EDITOR IMPROVEMENTS (1.5.4–1.5.5)
 ClassEditor.html is included for manual ID editing without game resources.

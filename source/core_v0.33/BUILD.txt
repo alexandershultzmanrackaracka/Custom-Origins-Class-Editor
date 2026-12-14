@@ -1,6 +1,0 @@
-Source: freestanding C, Windows x64 target. The supplied sites.h contains
-entry bytes from the tested executable and the assembled stub template.
-clang --target=x86_64-pc-windows-msvc -O2 -ffreestanding -fno-builtin -fno-stack-protector -c probe.c -o probe.obj
-lld-link /lib /def:kernel32.def /machine:x64 /out:kernel32.lib
-lld-link /lib /def:user32.def /machine:x64 /out:user32.lib
-lld-link /dll /entry:DllMain /nodefaultlib /machine:x64 /dynamicbase /nxcompat /out:CustomOriginsProbe.dll probe.obj kernel32.lib user32.lib

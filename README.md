@@ -6,6 +6,8 @@ The Custom Origins Class Editor provides an intuitive interface for creating, ed
 
 The editor also supports generating personalized item catalogs from vanilla or modded Elden Ring game resources, including item names and icons.
 
+This repository contains the editor source only, not the native in-game runtime. The root `CustomOriginsProbe.ini` is an example configuration and regression-test fixture. The editor's 32-Origin limit describes configuration authoring; actual in-game support depends on the separately installed runtime.
+
 ## Features
 
 - Create and customize up to 32 unique Origins.
